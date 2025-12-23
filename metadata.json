@@ -1,0 +1,10 @@
+
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "description": "Centurion V27: Business Edition for TS/AP Managed Job Applications and Expert Student Support.",
+  "name": "Centurion Elite Nexus"
+}
